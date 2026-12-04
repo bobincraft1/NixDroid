@@ -1,6 +1,5 @@
 { pkgs, ... }:
 {
-  #------- packages -----------#
     environment.packages = with pkgs; [
       starship
       fish
